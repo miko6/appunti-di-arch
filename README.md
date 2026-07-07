@@ -212,5 +212,5 @@ PGDWN playlist-next ; show-text "${playlist-pos-1}/${playlist-count}"
 - serve un *nerd-fonts*
 - `sudo pacman -S git base-devel ripgrep unzip wget` se non già installati  
 - `sudo pacman -Syu tree-sitter-cli`
-- copiare il file *init.lua* in */home/domenico/.config/nvim/*
+- copiare il file *init.lua* in */home/username/.config/nvim/*
 - riavviare nvim
