@@ -204,4 +204,13 @@ PGDWN playlist-next ; show-text "${playlist-pos-1}/${playlist-count}"
 
 `sudo systemctl enable --now avahi-daemon.service`
 
-- Installare il software *Acquisizione immagini* da Discover.  
+- Installare il software *Acquisizione immagini* da Discover.
+
+11. *neovim*
+
+- `sudo pacman -Syu neovim`
+- serve un *nerd-fonts*
+- `sudo pacman -S git base-devel ripgrep unzip wget` se non già installati  
+- `sudo pacman -Syu tree-sitter-cli`
+- copiare il file *init.lua* in */home/domenico/.config/nvim/*
+- riavviare nvim
