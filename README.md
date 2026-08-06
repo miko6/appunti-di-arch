@@ -13,19 +13,19 @@
 - Floorp
 - Konsole
 - mpv
-- kate
 - Telegram
 - LibreOffice
 - Ark  
 
 4. Installazione software da shell
 
-- sudo pacman -Syu dolphin
-- sudo pacman -Syu git
-- sudo pacman -Syu fastfetch
-- sudo pacman -Syu rsync
-- sudo pacman -Syu tlp
-- sudo pacman -Syu gwenview
+- `sudo pacman -Syu dolphin`
+- `sudo pacman -Syu git`
+- `sudo pacman -Syu fastfetch`
+- `sudo pacman -Syu rsync`
+- `sudo pacman -Syu tlp`
+- `sudo pacman -S notepadqq`
+- `sudo pacman -Syu gwenview`
 
 5. **SSH**
 
@@ -76,6 +76,8 @@ seguiamo i passaggi per configurarlo, le mie scelte:
 
 - Per terminare possiamo aggiungere qualche configurazione al file `/home/nomeutente/.config/fish/config.fish`  
 es. *alias clera clear*  
+    *alias vi="nvim"*  
+    *alias nano="vi"*  
 
 - Digitare `fish_config` per ulteriori configurazioni  
 
@@ -86,7 +88,7 @@ es. *alias clera clear*
 - creiamo il punto di mount per i due dischi  
 
 `sudo mkdir -p /mnt/NASm2`  
-`sudo mkdir -p /mnt/seagate  
+`sudo mkdir -p /mnt/seagate`    
 
 - ora in 
 
