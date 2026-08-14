@@ -24,7 +24,7 @@
 - `sudo pacman -Syu fastfetch`
 - `sudo pacman -Syu rsync`
 - `sudo pacman -Syu tlp`
-- `sudo pacman -S notepadqq`
+- `sudo pacman -S lite-xl`
 - `sudo pacman -Syu gwenview`
 
 5. **SSH**
@@ -151,7 +151,8 @@ aggiungiamo al file le seguenti linee
 192.168.1.xxx   pihole.local  
 192.168.1.xxx   webmin.local  
 192.168.1.xxx   portainer.local  
-192.168.1.xxx   bentopdf.local 
+192.168.1.xxx   bentopdf.local  
+ecc.  
 ```  
 
 8. *script* per **mpv** da aggiungere nella cartella */home/.config/mpv/scripts*: **[autoload.lua](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua)** - **[blacklist-extensions.lua](https://github.com/occivink/mpv-scripts/blob/master/scripts/blacklist-extensions.lua)**  
