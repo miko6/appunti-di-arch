@@ -15,7 +15,8 @@
 - mpv
 - Telegram
 - LibreOffice
-- Ark  
+- Ark
+- Kate  
 
 4. Installazione software da shell
 
@@ -26,6 +27,7 @@
 - `sudo pacman -Syu tlp`
 - `sudo pacman -S lite-xl`
 - `sudo pacman -Syu gwenview`
+- `sudo pacman -S tree`  
 
 5. **SSH**
 
@@ -215,5 +217,5 @@ PGDWN playlist-next ; show-text "${playlist-pos-1}/${playlist-count}"
 - serve un *nerd-fonts*
 - `sudo pacman -S git base-devel ripgrep unzip wget` se non già installati  
 - `sudo pacman -Syu tree-sitter-cli`
-- copiare il file *init.lua* in */home/username/.config/nvim/*
+- copiare il contenuto della cartella **nvim** di backup */home/username/.config/nvim/*
 - riavviare nvim
