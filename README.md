@@ -25,7 +25,6 @@
 - `sudo pacman -Syu fastfetch`
 - `sudo pacman -Syu rsync`
 - `sudo pacman -Syu tlp`
-- `sudo pacman -S lite-xl`
 - `sudo pacman -Syu gwenview`
 - `sudo pacman -S tree`  
 - `sudo pacman -S transmission-gtk`  
