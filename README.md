@@ -28,6 +28,7 @@
 - `sudo pacman -S lite-xl`
 - `sudo pacman -Syu gwenview`
 - `sudo pacman -S tree`  
+- `sudo pacman -S transmission-gtk`  
 
 5. **SSH**
 
