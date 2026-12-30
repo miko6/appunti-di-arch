@@ -11,16 +11,15 @@
 3. Installazione software da *Discover*
 
 - Floorp
-- mpv
-- Telegram
-- LibreOffice
-- Ark
-- Kate  
 
 4. Installazione software da shell
 
 - `sudo pacman -Syu konsole`  
 - `sudo pacman -Syu dolphin`
+- `sudo pacman -Syu kate`  
+- `sudo pacman -Syu telegram-desktop`  
+- `sudo pacman -Syu mpv`  
+- `sudo pacman -Syu ark`  
 - `sudo pacman -Syu git`
 - `sudo pacman -Syu fastfetch`
 - `sudo pacman -Syu rsync`
