@@ -11,7 +11,6 @@
 3. Installazione software da *Discover*
 
 - Floorp
-- Konsole
 - mpv
 - Telegram
 - LibreOffice
@@ -20,6 +19,7 @@
 
 4. Installazione software da shell
 
+- `sudo pacman -Syu konsole`  
 - `sudo pacman -Syu dolphin`
 - `sudo pacman -Syu git`
 - `sudo pacman -Syu fastfetch`
